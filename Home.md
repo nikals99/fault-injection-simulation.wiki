@@ -12,8 +12,8 @@ On the other hand a ghidra plugin was developed. For most usecases glitchings ca
 
 # Project structure
 The project is devided into three subprojects. 
-The jupyter notebooks inside the ```notebooks``` directory provide an easy to use introduction to glitch simulation. Further documentation can be found [[here]](TODO).
+The jupyter notebooks inside the ```notebooks``` directory provide an easy to use introduction to glitch simulation. Further documentation can be found [here](TODO).
 
-The ghidra plugin can be found in the ```ghidra_plugin``` directory. Further documentation can be found [[here]](TODO).
+The ghidra plugin can be found in the ```ghidra_plugin``` directory. Further documentation can be found [here](TODO).
 
-Common functionality aswell as the python scripts for the ghidra plugin can be found in the ```py_scripts``` directory. Functionality is documented [[here]](TODO). The python part can be executed without using ghidra aswell. 
+Common functionality aswell as the python scripts for the ghidra plugin can be found in the ```py_scripts``` directory. Functionality is documented [here](TODO). The python part can be executed without using ghidra aswell. 
