@@ -16,4 +16,6 @@ The jupyter notebooks inside the ```notebooks``` directory provide an easy to us
 
 The ghidra plugin can be found in the ```ghidra_plugin``` directory. Further documentation can be found [here](TODO).
 
-Common functionality aswell as the python scripts for the ghidra plugin can be found in the ```py_scripts``` directory. Functionality is documented [here](TODO). The python part can be executed without using ghidra aswell. 
+Common functionality, as well as the python scripts for the ghidra plugin can be found in the ```py_scripts``` directory. Functionality is documented [here](TODO). The python part can be executed without using ghidra aswell. 
+
+The ```example_binaries``` directory contains multiple examples that can be used with both the notebooks and the ghidra plugin. More information and instructions on how to build the examples can be found [here](TODO).
