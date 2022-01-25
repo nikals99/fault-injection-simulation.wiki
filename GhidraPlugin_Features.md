@@ -51,7 +51,20 @@ def custom_find(state):
 #### glitch addresses
 Glitchaddresses define a set of addresses at which angr tries to insert glitches.
 
-## Result Tab
+#### Running the glitch simulation
+The simulation is started by pressing the run button. During the simulation a detailed log can be seen in ghidras scripting console.
 
+## Result Tab
+When the simulation is finished, results can be found in the result tab.
+![](images/response_panel.png)
+The upper list contains all the glitched addresses that lead to a path that satisfies the find condition. When clicking on one of the addresses it is highlighted in ghidras assembly view. 
+The second list contains all the paths toward the selected glitch address. In addition to that the number of blocks and instructions is displayed. When clicking on a path the path is highlighted in assembly view.
 
 # Context Actions
+All options that specify an address can also be set by using a context menu in ghidra's assembly view. 
+Options that contain only a single address (findaddr/blankstate) can be set by selecting a single address. In the context menu GhidraFaultInjector->Set->Find Address needs to be clicked. 
+Options that contain multiple addresses (glitchaddrs/avoidaddrs) can be added by selecting an address range and then clicking GhidraFaultInjector->Add->Glitch Addresses. This can be done multiple times where each run adds the selected addresses to the list.
+
+All options can be cleared by clicking on GhidraFaultInjector->clear.
+
+![](images/context_menu.png)
