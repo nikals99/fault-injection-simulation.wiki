@@ -86,3 +86,13 @@ Currently the plugin uses one task. The ```FindGlitchTask``` is responsible for 
 Furthermore the task creates a subprocess that runs the python script responsible for running angr.
 
 ## Context Actions
+Context actions are defined in the ```GhidraFaultInjectorListingContextAction``` class which extends Ghidras ```ListingContextAction``` class. Inside the class multiple context actions can be added. They all follow the same scheme. First a ```ListingContextAction``` with an implemented
+```actionPerformed``` method is created. ```actionPerformed``` defines what action should be performed when the context action is clicked. Next the context action has to be assigned to a menu path. This is done as follows:
+```java
+contextAction.setPopupMenuData(new MenuData(new String[]{
+        MENUNAME,
+        "Path",
+        "TO Action"
+        }));
+```
+Lastly the contextAction needs to be added to the plugin to become available: ```pluginTool.addAction(setBlankStateAddress);```
