@@ -4,3 +4,4 @@
 - <a id="3">[3]</a> https://jupyter.org/
 - <a id="4">[4]</a> https://github.com/Nalen98/AngryGhidra
 - <a id="5">[5]</a> https://github.com/justfoxing/ghidra_bridge
+- <a id="6"<[6]</a> https://docs.angr.io/
